@@ -4,21 +4,10 @@ import { movies } from "../data/movies.js";
 
 function MovieList() {
   return (
-    <section className="movie-list">
-      <h2 className="movie-list__title">כל הסרטים</h2>
-      <div className="movie-list__grid">
-        {movies.map(movie => (
-          <MovieCard
-            title={movie.title}
-            year={movie.year}
-            duration={movie.duration}
-            genre={movie.genre}
-            rating={movie.rating}
-            poster={movie.poster}
-            available={movie.available}
-          />
-        ))}
-      </div>
+    <section>
+      <h2>הסרטים שלנו</h2>
+      <MovieCard />
+      <MovieCard />
     </section>
   );
 }
