@@ -23,3 +23,24 @@
   border: 1px dashed var(--border);
   border-radius: var(--radius);
 }
+.movie-card__my-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.movie-card__stars {
+  display: inline-flex;
+  gap: 2px;
+}
+
+.movie-card__star {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: var(--gold);
+  font-size: 1.1rem;
+  line-height: 1;
+}
