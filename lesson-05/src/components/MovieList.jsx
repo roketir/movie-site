@@ -2,7 +2,7 @@ import MovieCard from "./MovieCard.jsx";
 import "./MovieList.css";
 
 function MovieList({ title, movies }) {
-  console.log(movies);
+  
   return (
     <section className="movie-list">
       <h2 className="movie-list__title">{title}</h2>

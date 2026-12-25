@@ -7,7 +7,7 @@ function MovieCard({ title, year, duration, genre, rating, poster, available }) 
   function handleLike() {
     setLiked(!liked);
   }
-  console.log(title, year, duration, genre, rating, poster, available);
+  
   return (
     <article className="movie-card">
       <div className="movie-card__poster">
